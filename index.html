@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meerat | Software Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- FULL WEBSITE BACKGROUND ANIMATION -->
+  <div class="global-bg">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="logo"> Syeda Meerat</div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-item">Home</a></li>
+        <li><a href="#about" class="nav-item">About</a></li>
+        <li><a href="#skills" class="nav-item">Skills</a></li>
+        <li><a href="#projects" class="nav-item">Projects</a></li>
+        <li><a href="#contact" class="nav-item">Contact</a></li>
+      </ul>
+
+      <div class="menu" id="menuBtn">☰</div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title">Hi, I'm <span> Syeda Meerat</span></h1>
+      <h3 class="hero-subtitle">Software Engineering Student</h3>
+      <p class="hero-text">
+        I build clean, responsive and user-focused web applications.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section reveal">
+    <h2>About Me</h2>
+    <p class="section-text">
+      I am a passionate Software Engineering student with a strong interest
+      in front-end development and modern web technologies. I focus on writing
+      clean code and creating professional user experiences.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section light reveal">
+    <h2>Skills</h2>
+
+    <div class="grid">
+      <div class="card">HTML5</div>
+      <div class="card">CSS3</div>
+      <div class="card">JavaScript</div>
+      <div class="card">Bootstrap</div>
+      <div class="card">React (Basic)</div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section reveal">
+    <h2>Projects</h2>
+
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-image p1"></div>
+        <div class="project-content">
+          <h3>Blood Donation Mobile App</h3>
+          <span class="project-date">Dec 2022 – Apr 2023</span>
+          <p>
+            Flutter-based mobile app integrated with Firebase to connect blood donors
+            and recipients with real-time data and user authentication.
+          </p>
+          <span class="tech">Flutter • Firebase</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image p2"></div>
+        <div class="project-content">
+          <h3>Clothes Management System</h3>
+          <span class="project-date">Apr 2022 – Aug 2022</span>
+          <p>
+            Web-based system for clothing inventory and online sales.
+            Admins can manage products, categories, and orders efficiently.
+          </p>
+          <span class="tech">HTML • CSS • JavaScript • PHP • MySQL</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image p3"></div>
+        <div class="project-content">
+          <h3>Online Grocery Management System</h3>
+          <span class="project-date">Apr 2022 – Aug 2022</span>
+          <p>
+            Online grocery platform allowing users to browse products, manage carts,
+            and place orders. Admins can manage inventory and track sales.
+          </p>
+          <span class="tech">HTML • CSS • JavaScript • Database</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section light reveal">
+    <h2>Contact</h2>
+
+    <form class="contact-form" id="contactForm">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 Meerat. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
