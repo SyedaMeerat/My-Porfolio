@@ -1,140 +1,247 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Meerat | Software Engineer</title>
+  <title>Portfolio | Your Name</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
 
-  <!-- FULL WEBSITE BACKGROUND ANIMATION -->
-  <div class="global-bg">
-    <span></span><span></span><span></span><span></span><span></span>
-    <span></span><span></span><span></span><span></span><span></span>
-  </div>
-
   <!-- NAVBAR -->
-  <header>
-    <nav class="navbar">
-      <div class="logo"> Syeda Meerat</div>
+  <header class="header">
+    <nav class="nav container">
+      <a href="#" class="logo">Meerat<span>.</span></a>
 
       <ul class="nav-links" id="navLinks">
-        <li><a href="#home" class="nav-item">Home</a></li>
-        <li><a href="#about" class="nav-item">About</a></li>
-        <li><a href="#skills" class="nav-item">Skills</a></li>
-        <li><a href="#projects" class="nav-item">Projects</a></li>
-        <li><a href="#contact" class="nav-item">Contact</a></li>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
 
-      <div class="menu" id="menuBtn">☰</div>
+      <button class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </button>
     </nav>
   </header>
 
   <!-- HERO -->
-  <section id="home" class="hero">
-    <div class="hero-content">
-      <h1 class="hero-title">Hi, I'm <span> Syeda Meerat</span></h1>
-      <h3 class="hero-subtitle">Software Engineering Student</h3>
-      <p class="hero-text">
-        I build clean, responsive and user-focused web applications.
-      </p>
+  <section class="hero" id="home">
+    <div class="container hero-grid">
 
-      <div class="hero-buttons">
-        <a href="#projects" class="btn">View My Work</a>
-        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      <div class="hero-text reveal">
+        <p class="tag">Software Engineering Student 💻</p>
+        <h1>Hi, I'm <span>Syeda Meerat</span></h1>
+        <p class="sub">
+          I design modern and responsive websites using HTML, CSS, JavaScript,
+          and I’m improving my skills in React.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#projects" class="btn">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Hire Me</a>
+        </div>
+
+        <div class="hero-mini">
+          <div class="mini-card">
+            <h3>5</h3>
+            <p>Mini Projects</p>
+          </div>
+          <div class="mini-card">
+            <h3>Fast</h3>
+            <p>Responsive UI</p>
+          </div>
+          <div class="mini-card">
+            <h3>Clean</h3>
+            <p>Modern Design</p>
+          </div>
+        </div>
       </div>
+
+      <div class="hero-card reveal">
+        <h2>Quick Info</h2>
+        <p><b>Role:</b> Front-End Developer</p>
+        <p><b>Email:</b> syedameerat@gmail.com</p>
+        <p><b>Location:</b> Pakistan</p>
+        <p><b>Available:</b> Yes (Freelance / Internship)</p>
+
+        <a href="SYEDA-MEERAT-ARSHAD-RESUME.pdf" id="downloadCV" class="btn">Download CV</a>
+      </div>
+
     </div>
   </section>
 
   <!-- ABOUT -->
-  <section id="about" class="section reveal">
-    <h2>About Me</h2>
-    <p class="section-text">
-      I am a passionate Software Engineering student with a strong interest
-      in front-end development and modern web technologies. I focus on writing
-      clean code and creating professional user experiences.
-    </p>
+  <section class="section" id="about">
+    <div class="container grid-2">
+
+      <div class="about-box reveal">
+        <h2>About Me</h2>
+        <p>
+          I’m a Software Engineering student who loves building clean,
+          modern and responsive websites. I focus on creating user-friendly
+          designs and improving my coding skills daily.
+        </p>
+
+        <div class="about-points">
+          <div class="point">✅ Responsive UI Design</div>
+          <div class="point">✅ Clean HTML / CSS Structure</div>
+          <div class="point">✅ JavaScript Functionality</div>
+        </div>
+
+        <a href="#contact" class="btn">Let's Work Together</a>
+      </div>
+
+      <div class="about-img reveal">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80"
+          alt="Profile">
+      </div>
+
+    </div>
   </section>
 
   <!-- SKILLS -->
-  <section id="skills" class="section light reveal">
-    <h2>Skills</h2>
+  <section class="section section-soft" id="skills">
+    <div class="container">
 
-    <div class="grid">
-      <div class="card">HTML5</div>
-      <div class="card">CSS3</div>
-      <div class="card">JavaScript</div>
-      <div class="card">Bootstrap</div>
-      <div class="card">React (Basic)</div>
+      <div class="section-title reveal">
+        <h2>Skills</h2>
+        <p>My current technical skills and progress.</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card reveal">
+          <h3>HTML</h3>
+          <div class="bar"><span style="width: 95%"></span></div>
+          <p>95%</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <h3>CSS</h3>
+          <div class="bar"><span style="width: 90%"></span></div>
+          <p>90%</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <h3>JavaScript</h3>
+          <div class="bar"><span style="width: 75%"></span></div>
+          <p>75%</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <h3>Bootstrap</h3>
+          <div class="bar"><span style="width: 80%"></span></div>
+          <p>80%</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <h3>React (Learning)</h3>
+          <div class="bar"><span style="width: 55%"></span></div>
+          <p>55%</p>
+        </div>
+
+        <div class="skill-card reveal">
+          <h3>Git & GitHub</h3>
+          <div class="bar"><span style="width: 70%"></span></div>
+          <p>70%</p>
+        </div>
+
+      </div>
     </div>
   </section>
 
   <!-- PROJECTS -->
-  <section id="projects" class="section reveal">
-    <h2>Projects</h2>
+  <section class="section" id="projects">
+    <div class="container">
 
-    <div class="projects-grid">
+      <div class="section-title reveal">
+        <h2>Projects</h2>
+        <p>Some of my recent work.</p>
+      </div>
 
-      <div class="project-card">
-        <div class="project-image p1"></div>
-        <div class="project-content">
+      <div class="project-grid">
+
+        <div class="project-card reveal">
           <h3>Blood Donation Mobile App</h3>
-          <span class="project-date">Dec 2022 – Apr 2023</span>
-          <p>
-            Flutter-based mobile app integrated with Firebase to connect blood donors
-            and recipients with real-time data and user authentication.
-          </p>
-          <span class="tech">Flutter • Firebase</span>
+          <p>Responsive Blood Donation Mobile App. Developed a Flutter-based mobile app usig Firebase to connect blood
+            donors and recipients with real-time data and user authentication.</p>
+          <div class="project-btns">
+            <a href="#" class="btn">Source Code</a>
+          </div>
         </div>
-      </div>
 
-      <div class="project-card">
-        <div class="project-image p2"></div>
-        <div class="project-content">
+        <div class="project-card reveal">
           <h3>Clothes Management System</h3>
-          <span class="project-date">Apr 2022 – Aug 2022</span>
-          <p>
-            Web-based system for clothing inventory and online sales.
-            Admins can manage products, categories, and orders efficiently.
-          </p>
-          <span class="tech">HTML • CSS • JavaScript • PHP • MySQL</span>
+          <p>Developed a web-based Clothes Management System to manage clothing inventory and online sales. The website
+            allows users to browse and purchase clothes online, while
+            administrators can manage products, categories, and orders efficiently using a secure
+            and responsive interface. using HTML, CSS and JavaScript.</p>
+          <div class="project-btns">
+            <a href="#" class="btn">Source Code</a>
+          </div>
         </div>
-      </div>
 
-      <div class="project-card">
-        <div class="project-image p3"></div>
-        <div class="project-content">
+        <div class="project-card reveal">
           <h3>Online Grocery Management System</h3>
-          <span class="project-date">Apr 2022 – Aug 2022</span>
-          <p>
-            Online grocery platform allowing users to browse products, manage carts,
-            and place orders. Admins can manage inventory and track sales.
-          </p>
-          <span class="tech">HTML • CSS • JavaScript • Database</span>
+          <p>Developed an Online Grocery Management System to streamline online shopping and
+            store management processes. The system allows users to browse products, manage carts,
+            and place orders, while admins can manage inventory, track sales, and update product
+            details. Built using modern web technologies to ensure a secure, user-friendly, and
+            efficient online shopping experience.</p>
+          <div class="project-btns">
+          <a href="#" class="btn">Source Code</a>
+          </div>
         </div>
-      </div>
 
+      </div>
     </div>
   </section>
 
   <!-- CONTACT -->
-  <section id="contact" class="section light reveal">
-    <h2>Contact</h2>
+  <section class="section section-soft" id="contact">
+    <div class="container grid-2">
 
-    <form class="contact-form" id="contactForm">
-      <input type="text" placeholder="Your Name" required />
-      <input type="email" placeholder="Your Email" required />
-      <textarea placeholder="Your Message" required></textarea>
-      <button type="submit">Send Message</button>
-    </form>
+      <div class="contact-box reveal">
+        <h2>Contact Me</h2>
+        <p>If you want a website or need help, feel free to contact me.</p>
+
+        <div class="contact-info">
+          <p>📧 syedameerat@gmail.com</p>
+          <p>📍 Pakistan</p>
+          <p>💬 WhatsApp: +92 316 4307182</p>
+        </div>
+
+        <a href="#" id="whatsappBtn" class="btn">WhatsApp Me</a>
+      </div>
+
+      <form class="form reveal" id="contactForm">
+        <h2>Send Message</h2>
+
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+        <p class="form-msg" id="formMsg"></p>
+      </form>
+
+    </div>
   </section>
 
-  <footer>
-    <p>© 2026 Meerat. All Rights Reserved.</p>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-flex">
+      <p>© 2026 Syeda Meerat — All Rights Reserved.</p>
+      <p class="small">Made with 💜 using HTML, CSS & JS</p>
+    </div>
   </footer>
 
   <script src="script.js"></script>
 </body>
+
 </html>
